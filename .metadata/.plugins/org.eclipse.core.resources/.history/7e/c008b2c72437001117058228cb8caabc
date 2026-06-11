@@ -1,0 +1,15 @@
+package com.example.EmailDemo;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class FinalUser {
+  public void  sendEmail(String A) {
+	  System.out.print("vamsi email"+ A);
+  }
+
+public static void registerUserEmail(String string) {
+	// TODO Auto-generated method stub
+	
+}
+}

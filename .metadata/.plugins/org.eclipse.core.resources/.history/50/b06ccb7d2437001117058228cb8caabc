@@ -1,0 +1,19 @@
+package com.example.EmailDemo;
+
+import org.springframework.beans.factory.annotation.Autowired;
+
+public class UserEmail {
+    private FinalUser message;
+   @Autowired
+   public UserEmail(FinalUser message) {
+	   this.message = message;
+   }
+   
+   public void registerUserEmail (String email) {
+	   System.out.print("register successfully");
+	   message.sendEmail(email);
+	   
+   }
+    
+    
+}

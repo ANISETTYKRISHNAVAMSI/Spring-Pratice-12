@@ -1,0 +1,7 @@
+package com.example.EmailDemo;
+
+public class FinalUser {
+  public void sendEmail(String A) {
+	  System.out.print("vamsi email"+ A);
+  }
+}
